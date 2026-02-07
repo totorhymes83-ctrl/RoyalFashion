@@ -1,0 +1,116 @@
+body {
+    margin: 0;
+    font-family: Poppins, sans-serif;
+    background: #faf7f5;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg,#7b1e3c,#a8325a);
+    color: #fff;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Info */
+.info {
+    text-align: center;
+    background: #fff;
+    padding: 15px;
+}
+
+.rating {
+    color: #f5b400;
+}
+
+/* Sections */
+section {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+h2 {
+    text-align: center;
+    color: #7b1e3c;
+}
+
+/* Products */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 25px;
+}
+
+.product {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+.product img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.product p {
+    font-weight: bold;
+}
+
+.btn {
+    display: inline-block;
+    background: #25d366;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+/* Reviews */
+.reviews {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 15px;
+}
+
+.review {
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Map */
+iframe {
+    width: 100%;
+    height: 300px;
+    border: 0;
+    border-radius: 15px;
+}
+
+/* Footer */
+footer {
+    background: #7b1e3c;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+}
+
+/* WhatsApp */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    background: #25d366;
+    color: #fff;
+    font-size: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+  }
